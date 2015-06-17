@@ -1,6 +1,8 @@
 # Robot_Forex : martingale et moyenne
 
 ![Statistiques de gains et pertes selon l'heure du jour](http://dpaninfor.fr/Captures/gain%20et%20pertes%20selon%20l'heure%20(martingale_Forex).jpg)
+> Statistiques sur la version du robot de la branche github martingale ([3b74e51](https://github.com/abhacid/Robot_Forex/commit/3b74e51718d21c6ee19b8ca5b91b775628b2b768))
+***
 
 ## Sommaire
 Ce projet permet d'écrire un robot de trading basé sur un exemple [Robot_Forex](http://ctdn.com/algos/cbots/show/225) de base écrit par [imWald](http://ctdn.com/users/profile/imWald) sur le dépôt de code source [CTDN](http://ctdn.com).
