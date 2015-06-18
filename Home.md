@@ -16,6 +16,22 @@ Un stop loss et un take profit est appliqué sur chacune des positions mais en s
 
 Pour décider à partir de quel niveau de perte on prends une nouvelle position, on estime l'écart `prix max-prix min` sur une période de 25 bougies et on divise cet écart par 4 ce qui donne une grille dont l'écartement varie en fonction de la volatilité des prix, elle est de plus en plus resserrée lorsque la volatilité diminue.
 
+## Utilisation
+D'un point de vue pratique, il est recommandé de cloner la solution dans le répertoire C:\Users\{user}\Documents\cAlgo\Sources\Robots. Cela permettra une intégration parfaite entre cAlgo, Visual studio et Github.
+Après avoir compilé le programme sous visual studio 2013, allez dans cAlgo et créez une instance EURUSD avec les paramètres suivants (non optimisés) :
+_**Max Risk (%) = 3**_ représente le risque maximum en % de perte du capital initial du compte de trading,
+
+_**Take Profit = 10**_ représente le profit en PIPS si la position est gagnante sans utilisation de la martingale,
+
+_**Profit Factor = 0.2**_ représente le rapport (Take Profit)/(Stop Loss),
+
+_**Martingale = 0.3**_ représente le coefficient de martingale : volum2 = volum1*(1+Martingale),
+
+_**Max Orders = 6**_ représente le nombre maximum de positions ouvertes.
+
+
+***
+
 ## Commentaires
 ### **cAlgo_Fanatic - February 27, 2013 @ 14:47**
 You might want to use labels (see http://ctdn.com/forum/whats-new/labels-and-a-new-method-to-create-orders) or a List (see http://ctdn.com/forum/calgo-reference-samples/56) for the positions opened by each robot in order to control only the positions of each robot. GetPositionsSide() loops through all the positions under the account and if one currency has the opposite direction of the other then it returns -1, thus not effectively controlling the direction of each currency and resulting in no action. If you need help with the code please post a question in the Robot (cBot) Development Support section of the forum (http://ctdn.com/forum/cbot-support).
