@@ -20,6 +20,10 @@ Pour décider à partir de quel niveau de perte on prends une nouvelle position,
 D'un point de vue pratique, il est recommandé de cloner la solution dans le répertoire C:\Users\{user}\Documents\cAlgo\Sources\Robots. Cela permettra une intégration parfaite entre cAlgo, Visual studio et Github.
 Après avoir compilé le programme sous visual studio 2013, allez dans cAlgo et créez une instance EURUSD avec les paramètres suivants (non optimisés) : 
 
+_**Symbol = EURUSD,**_
+
+_**Timeframe = m3,**_
+
 _**Max Risk (%) = 3**_ représente le risque maximum en % de perte du capital initial du compte de trading,
 
 _**Take Profit = 10**_ représente le profit en PIPS si la position est gagnante sans utilisation de la martingale,
