@@ -1,7 +1,5 @@
 # La vie d'un développeur de robots
 
-![casse tête mathématique](http://dpaninfor.fr/Captures/casse-tete.jpg)
-
 C'est pas facile d'être un programmeur de robot, à chaque modification de code vous êtes confronté au problème de débug avec une plateforme de trading qui en fait qu'à sa tête, sans compter les difficultés pour calculer correctement les take profit, stop loss et money management. Voici un exemple :
 
 ## exemple de calcul
